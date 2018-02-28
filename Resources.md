@@ -15,3 +15,7 @@ https://dzone.com/articles/an-introduction-to-q
 
 Beginner guide to Quantum Computing by IBM:
 https://www.youtube.com/watch?v=S52rxZG-zi0
+
+Running an experiment in the IBM quantum experience: 
+https://www.youtube.com/watch?v=pYD6bvKLI_c
+
