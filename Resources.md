@@ -12,3 +12,6 @@ https://www.youtube.com/watch?v=Gp_VhUF4wBM&list=PLXtHYVsvn_b9LhFSXcMbgUK6YFWnI0
 
 Another introduction to Q#, "in-a-nutshell":
 https://dzone.com/articles/an-introduction-to-q 
+
+Beginner guide to Quantum Computing by IBM:
+https://www.youtube.com/watch?v=S52rxZG-zi0
